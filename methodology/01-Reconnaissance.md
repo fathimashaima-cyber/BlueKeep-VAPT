@@ -1,4 +1,4 @@
-# 🔍 Network Discovery: 
+# Network Discovery: 
 ### Command= netdiscover 192.168.1.1/24
 <img width="1152" height="631" alt="WhatsApp Image 2026-07-27 at 8 49 00 PM" src="https://github.com/user-attachments/assets/6fc6dfa5-5343-485c-be27-058539acc26d" />
 
