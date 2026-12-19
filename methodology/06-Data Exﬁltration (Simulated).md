@@ -1,4 +1,4 @@
-# 📂 Created a dummy file on the compromised machine and downloaded it through Meterpreter to demonstrate the impact of successful exploitation.
+# Created a dummy file on the compromised machine and downloaded it through Meterpreter to demonstrate the impact of successful exploitation.
 
 ## Actions Taken:
 ### Opened a command shell from Meterpreter:
