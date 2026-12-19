@@ -8,7 +8,7 @@ The assessment focused on discovering vulnerabilities, validating them through c
 
 The primary vulnerability identified was **BlueKeep (CVE-2019-0708)**, which was successfully exploited using the **Metasploit Framework**, resulting in a Meterpreter session and demonstrating the security risks of unpatched Remote Desktop Services.
 
-> ⚠️ **Disclaimer:** This project was conducted only in an isolated virtual lab for educational purposes. No unauthorized systems were targeted.
+> **Disclaimer:** This project was conducted only in an isolated virtual lab for educational purposes. No unauthorized systems were targeted.
 
 
 #  Objectives
